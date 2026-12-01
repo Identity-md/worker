@@ -1,7 +1,7 @@
-# Worker 0.1.48+25a21597
+# Worker 0.1.48+3d3cfc53
 
-## What changed since worker-v0.1.48-0ce771dea70c
+## What changed since worker-v0.1.48-25a21597d837
 
-- Bump the npm-minor-and-patch group with 7 updates
+- Bump ws
 
-Source commit `25a21597d837`.
+Source commit `3d3cfc53c4be`.
