@@ -1,8 +1,7 @@
-# Worker 0.1.48+0ce771de
+# Worker 0.1.48+25a21597
 
-## What changed since worker-v0.1.47-de17d8f54046
+## What changed since worker-v0.1.48-0ce771dea70c
 
-- Worker 0.1.48: a prebuilt archive that names its root as ./ unpacks
-- Worker: a prebuilt archive that names its root as ./ unpacks
+- Bump the npm-minor-and-patch group with 7 updates
 
-Source commit `0ce771dea70c`.
+Source commit `25a21597d837`.
