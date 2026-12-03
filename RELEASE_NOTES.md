@@ -1,7 +1,8 @@
-# Worker 0.1.48+31682e90
+# Worker 0.1.48+70210097
 
-## What changed since worker-v0.1.48-38cf7475512f
+## What changed since worker-v0.1.48-31682e901c7a
 
-- Launch manifest: a constructor may take 32 words, so a 24-field struct can be written
+- Worker: a no-output task whose paths are all under artifacts/ asks which output to name
+- Worker: a task that names no outputs is told nothing under artifacts/ leaves the machine
 
-Source commit `31682e901c7a`.
+Source commit `70210097b581`.
