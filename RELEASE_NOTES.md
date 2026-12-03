@@ -1,7 +1,7 @@
-# Worker 0.1.48+38cf7475
+# Worker 0.1.48+31682e90
 
-## What changed since worker-v0.1.48-3d3cfc53c4be
+## What changed since worker-v0.1.48-38cf7475512f
 
-- Dependencies: ws 8.23.1 and 7.5.14 everywhere, past GHSA-37g9-w4hg-h9qr
+- Launch manifest: a constructor may take 32 words, so a 24-field struct can be written
 
-Source commit `38cf7475512f`.
+Source commit `31682e901c7a`.
