@@ -1,11 +1,10 @@
-# Worker 0.1.48+0f5f194e
+# Worker 0.1.48+bfdc9122
 
-## What changed since worker-v0.1.48-70210097b581
+## What changed since worker-v0.1.48-0f5f194e0947
 
-- Docs: foundry among the machine tools, what it checks and how the plane holds it to its pin
-- Doctor: a forge off the verifier's release is told it gets no goal items that require foundry
-- Worker: the machine report is found again every 30 minutes, so foundry counts without a restart
-- Worker: the machine probe finds foundry, the verifier's forge and the default solc where a jailed task runs them
-- Protocol: foundry joins the machine tools, the verifier's forge with the default solc, counted only at the plane's own releases
+- Worker: a juror asks the plane for an execution's calls it cannot find, and waits while the plane has none
+- Worker: a failed trace makes a juror wait, and only the action of a frame that ran is decoded
+- Worker: a juror on its own endpoint reads what a mandate spent in pages the endpoint serves
+- Worker: a juror counts an execution sent through the gas station, or any contract, by the calls its action hashes to
 
-Source commit `0f5f194e0947`.
+Source commit `bfdc91229ebb`.
