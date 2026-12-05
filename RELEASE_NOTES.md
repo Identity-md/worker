@@ -1,11 +1,11 @@
-# Worker 0.1.49+5b7a21fc
+# Worker 0.1.49+d1ff3ca3
 
-## What changed since worker-v0.1.48-bfdc91229ebb
+## What changed since worker-v0.1.49-5b7a21fc8d4e
 
-- Worker 0.1.49: the juror root checks of the 2026-12-04 review ship as 0.1.49
-- Jury roots: an approval holds each seat's owner at the root's proposal (review K4)
-- Jury roots: a juror refuses a root that drops its own live seat, and cancels one (review K3)
-- Jury roots: the plane offers a chain only where the worker release names its root (review K2)
-- Jury roots: the cancel jury stops a captured rotation (review K1)
+- Protocol: the executor build before the review is accepted on Sepolia only
+- Plane: a jury action whose execute no transaction can carry is refused as it is written
+- Plane: the treasury doors refuse a jury larger than its chain can send an action of
+- Protocol: a jury's scope is held to what the scoped factory's check takes
+- Protocol: the executor code check accepts both JuryExecutor builds, Sepolia's and the reviewed one
 
-Source commit `5b7a21fc8d4e`.
+Source commit `d1ff3ca32aac`.
