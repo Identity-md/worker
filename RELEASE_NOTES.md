@@ -1,11 +1,8 @@
-# Worker 0.1.49+d1ff3ca3
+# Worker 0.1.49+19066d38
 
-## What changed since worker-v0.1.49-5b7a21fc8d4e
+## What changed since worker-v0.1.49-d1ff3ca32aac
 
-- Protocol: the executor build before the review is accepted on Sepolia only
-- Plane: a jury action whose execute no transaction can carry is refused as it is written
-- Plane: the treasury doors refuse a jury larger than its chain can send an action of
-- Protocol: a jury's scope is held to what the scoped factory's check takes
-- Protocol: the executor code check accepts both JuryExecutor builds, Sepolia's and the reviewed one
+- Bump the npm-minor-and-patch group with 6 updates
+- Bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group
 
-Source commit `d1ff3ca32aac`.
+Source commit `19066d383b59`.
