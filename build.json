@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repository": "Identity-md/worker",
-  "sourceCommit": "0cfba5c29820e89d6a986824c7e6103c66e41d36",
+  "sourceCommit": "6c47636f184844bbb6da61a7ba59bc31656b36a0",
   "sourceDirty": false,
-  "inputHash": "90e54ec52b382c0b8469a2479038188bfaf9d46beb0674bd6191b9c6857ccd90",
+  "inputHash": "0e3c73b3b359fae2292bf3f072fb783724bebe67c65fcc768341cbe40fbbd2b1",
   "version": "0.1.51",
-  "daemonVersion": "0.1.51+0cfba5c2"
+  "daemonVersion": "0.1.51+6c47636f"
 }
