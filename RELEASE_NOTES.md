@@ -1,7 +1,7 @@
-# Worker 0.1.51+6c47636f
+# Worker 0.1.51+4da614dd
 
-## What changed since worker-v0.1.51-0cfba5c29820
+## What changed since worker-v0.1.51-6c47636f1848
 
-- Support GPT-6.3 Astra and check managed Codex and Claude CLIs during imd update
+- Bump the npm-minor-and-patch group with 11 updates
 
-Source commit `6c47636f1848`.
+Source commit `4da614dd3a22`.
