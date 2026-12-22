@@ -1,13 +1,10 @@
-# Worker 0.1.52+cb612d7d
+# Worker 0.1.53+52108a1e
 
-## What changed since worker-v0.1.51-4da614dd3a22
+## What changed since worker-v0.1.52-cb612d7d9725
 
-- Foundry pre-flight: Solidity kept under any name forge takes as a source is read for inline config
-- CI: the Linux test holds forge to the programs it was seen to start
-- Worker 0.1.52: the Foundry pre-flight reads a tree's links, read paths and .env before forge is run
-- CI: foundry-linux tries on Linux what a tree's .env reaches through forge, on a draft too
-- Foundry pre-flight: a path a test or the compiler may read is followed on disk, and may not leave the checkout
-- Foundry pre-flight: a .env that sets the machine's own names is refused before forge is started
-- Foundry pre-flight: a link named .sol is read through to its file, whatever that file is called
+- Worker 0.1.53: every forge the worker starts for a task runs in a jail of its own, and a rewritten server or a retired device key is repaired
+- Worker: imd service install --server names a self-hosted plane on every start the service makes
+- Worker: the forge jail is run with real forge under bubblewrap in CI, and nothing outside the checkout is writable in it
+- Worker: its own forge runs in a jail, and a rewritten server or a retired device key is repaired
 
-Source commit `cb612d7d9725`.
+Source commit `52108a1ee14e`.
