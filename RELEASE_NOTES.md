@@ -1,11 +1,7 @@
-# Worker 0.1.55+e488c306
+# Worker 0.1.56+353e79d2
 
-## What changed since worker-v0.1.53-52108a1ee14e
+## What changed since worker-v0.1.55-e488c3069b32
 
-- Tests: the release update test expects a started worker to say it keeps its CLI current
-- Worker 0.1.55: a worker says whether it keeps its CLI current, and why not
-- Worker 0.1.54: Claude Opus 5.6 is an approved premium model, and the one named for tests and websites on Claude
-- Prices: a Claude Sonnet 5.5 cache read is $0.10 a million tokens, as Anthropic's table gives it
-- Dependencies: the wallet kit's axios and es-toolkit are on their patched releases
+- Worker 0.1.56: a worker whose update gate stops short says where
 
-Source commit `e488c3069b32`.
+Source commit `353e79d2298f`.
