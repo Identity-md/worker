@@ -1,7 +1,7 @@
-# Worker 0.1.56+353e79d2
+# Worker 0.1.57+cbd5151b
 
-## What changed since worker-v0.1.55-e488c3069b32
+## What changed since worker-v0.1.56-353e79d2298f
 
-- Worker 0.1.56: a worker whose update gate stops short says where
+- Worker 0.1.57: a held CLI update says how far short and since when
 
-Source commit `353e79d2298f`.
+Source commit `cbd5151b343f`.
