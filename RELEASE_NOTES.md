@@ -1,7 +1,7 @@
-# Worker 0.1.57+cbd5151b
+# Worker 0.1.57+f7cb1ce9
 
-## What changed since worker-v0.1.56-353e79d2298f
+## What changed since worker-v0.1.57-cbd5151b343f
 
-- Worker 0.1.57: a held CLI update says how far short and since when
+- Bump the npm-minor-and-patch group across 1 directory with 9 updates
 
-Source commit `cbd5151b343f`.
+Source commit `f7cb1ce9d8a1`.
