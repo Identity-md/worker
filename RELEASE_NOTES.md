@@ -1,10 +1,7 @@
-# Worker 0.1.60+87ab0b2a
+# Worker 0.1.61+ee9a9078
 
-## What changed since worker-v0.1.59-f43f38479664
+## What changed since worker-v0.1.60-87ab0b2abe8e
 
-- Foundry pre-flight: the record counts the five jobs of 2026-12-22 beside the seven of 12-23
-- Worker 0.1.60: the Foundry pre-flight lets a repository name forge's solver and compilers only by forge's own names
-- CI: foundry-linux holds forge to the programs it starts for the solver and the compilers a config names
-- Foundry pre-flight: a config names a solver or vyper only by forge's own name for it, alone, and solc only by a version
+- Foundry guard: a repository's .env cannot make a failing test suite exit 0
 
-Source commit `87ab0b2abe8e`.
+Source commit `ee9a90781030`.
