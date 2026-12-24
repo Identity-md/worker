@@ -1,7 +1,8 @@
-# Worker 0.1.58+4ba4a39c
+# Worker 0.1.59+f43f3847
 
-## What changed since worker-v0.1.57-f7cb1ce9d8a1
+## What changed since worker-v0.1.58-4ba4a39cb794
 
-- Worker 0.1.58: a recovery mark a killed worker left no longer holds a shared install for good
+- imd doctor: Homebrew is named only for a Homebrew path, and the release list gets 30 seconds
+- Worker 0.1.59: imd doctor says whether the worker keeps each CLI current, and why an update does not move
 
-Source commit `4ba4a39cb794`.
+Source commit `f43f38479664`.

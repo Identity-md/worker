@@ -223,7 +223,9 @@ Code's is, which your interactive sessions run) is never rolled back: the worker
 self-test deciding the work it takes, and `imd doctor` says whether its checks found a fault in it and
 what to do. A
 Homebrew install is left alone, and `"runtimeUpdates": false` in `~/.identitymd/config.json` turns
-this off.
+this off. `imd doctor` says, for each installed CLI, whether this worker keeps it current, and where an
+update does not move (a full disk, a folder your user cannot write, another worker's turn, an install the
+worker does not manage), why and what you can do.
 
 Updates need no GitHub account or CLI, and the updater never requests sudo, so the global
 installation must be writable by your user. If you leave `--auto-update` out, updates are yours to
