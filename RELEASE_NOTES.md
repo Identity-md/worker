@@ -1,7 +1,7 @@
-# Worker 0.1.61+ee9a9078
+# Worker 0.1.62+0f3d0864
 
-## What changed since worker-v0.1.60-87ab0b2abe8e
+## What changed since worker-v0.1.61-ee9a90781030
 
-- Foundry guard: a repository's .env cannot make a failing test suite exit 0
+- Worker 0.1.62: a repository's .env or test directory no longer holds the process that reads it
 
-Source commit `ee9a90781030`.
+Source commit `0f3d086483a4`.
