@@ -1,19 +1,18 @@
-# Worker 0.1.63+3bd10623
+# Worker 0.1.64+05345a19
 
-## What changed since worker-v0.1.62-0f3d086483a4
+## What changed since worker-v0.1.63-3bd10623ea61
 
-- Tests: the install lock's test sets its lock's time to a whole second
-- Protocol: canonical JSON names an entry where it stands after an entry before it threw
-- Worker: a host's robots.txt rules are matched against a path that is noted once
-- Tests: the generated inputs of the comparison tests no longer repeat
-- Canonical JSON: its timing test compares nested numbers with the same numbers flat
-- Worker 0.1.63: text a worker reads from outside no longer holds it
-- Guard: a proof run's tally is read in the time its output's length takes
-- Build reader: the slashes at the end of a repository's source folder come off by a loop
-- Worker: a cited page's markup comes out in the time the page's length takes
-- Worker: a host's robots.txt can no longer hold the worker that reads it
-- Worker: empty lines in a repository's foundry.toml no longer hold the worker before its agent starts
-- Canonical JSON: a value is written in the time its size takes, whatever it is nested in
-- Addresses in text: the end of a URL or of an IP address is read in the time its length takes
+- Worker: the folder is taken out of a refusal's words whole, however it was passed
+- Docs: the release row names the unread archive and the refusal's words, and the search's measured cost
+- Worker: a refusal's words leave out the folder on this machine a file would have gone to
+- Worker: an archive whose own file cannot be read is refused, gzip and zstd too
+- Worker: a download refused with a write still on its way is held by a test
+- Docs: what `firstAt` costs on ordinary text, and where the plane uses it
+- Worker: a file the disk will not take is refused where it is written, and no file is left open
+- Worker 0.1.64: an archive and a cited quote are read in the time their length takes
+- Worker: a member's folder is looked up in the time its path takes, however deep the archive is
+- Worker: the body a folder or a link declares in an archive is passed over, not held
+- Worker: a quote or a snippet is looked for in the time the page and the quote take
+- Worker: an archive's pax records and member names are read in the time their length takes
 
-Source commit `3bd10623ea61`.
+Source commit `05345a190afb`.
