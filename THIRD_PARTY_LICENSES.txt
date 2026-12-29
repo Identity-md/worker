@@ -28,7 +28,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ========================================================================
-@noble/curves@1.9.7
+@noble/curves@1.9.8
 License: MIT
 
 --- LICENSE ---
@@ -165,7 +165,7 @@ SOFTWARE.
 
 
 ========================================================================
-ox@0.16.7
+ox@0.16.9
 License: MIT
 
 --- LICENSE ---
@@ -220,7 +220,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-viem@2.58.14
+viem@2.58.15
 License: MIT
 
 --- LICENSE ---
